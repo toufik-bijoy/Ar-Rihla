@@ -1,1 +1,1 @@
-# আর-রিহলা (Ar-Rihla) — 100% Native Kotlin + Jetpack Compose (v6.0)
+# আর-রিহলা (Ar-Rihla) (v6.0)
