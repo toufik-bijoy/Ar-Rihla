@@ -1,0 +1,1 @@
+# Keep JSON models intact
